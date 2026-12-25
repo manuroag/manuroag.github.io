@@ -17,9 +17,9 @@
   --global-footer-link-color: #{$amarillo-izamal}; // $white-color
   --global-distill-app-color: #{$grey-color};
   --global-divider-color: rgba(0, 0, 0, 0.1);
-  --global-card-bg-color: #{$code-bg-color-light};
+  --global-card-bg-color: #{$crisp-white}; // $code-bg-color-light
   --global-navbar-bg-color: #{$blue-navbar-palette};
-  --global-highlight-color: #{$rosa-mexicano}; // $red-color-dark
+  --global-highlight-color: #{$grana-cochinilla}; // $red-color-dark
   --global-back-to-top-bg-color: #{$blue-color-palette4};
   --global-back-to-top-bg-color2: rgba(
     #{color.channel($black-color, "red", $space: rgb)},
