@@ -82,7 +82,7 @@ html[data-theme="dark"] {
   --global-code-bg-color: #{$green-card-palette-dark2};
   --global-text-color: #{$grey-color-light};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$grana-cochinilla};
+  --global-theme-color: #3a9cb0;
   --global-hover-color: #E4007C;
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #0d111d;
@@ -92,7 +92,7 @@ html[data-theme="dark"] {
   --global-divider-color: #424246;
   --global-card-bg-color: #{$green-card-palette-dark2};
   --global-navbar-bg-color: #{$grey-color-dark};
-  --global-back-to-top-bg-color: #{$grana-cochinilla};
+  --global-back-to-top-bg-color: #3a9cb0;
   --global-back-to-top-bg-color2: rgba(
     #{color.channel($white-color, "red", $space: rgb)},
     #{color.channel($white-color, "green", $space: rgb)},
