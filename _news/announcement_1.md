@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-See you again in Paris! This time at the [_**Physics and Life**_](https://www.ijm.fr/event/physics-life-days-2025/) annual meeting at the Institut Jacques Monod. 😃🧪🥼
+See you again in Paris! This time at the [Physics and Life](https://www.ijm.fr/event/physics-life-days-2025/) annual meeting at the Institut Jacques Monod. 😃🧪🥼
