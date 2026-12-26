@@ -17,7 +17,7 @@ h6,
 .h1, .h2, .h3, .h4, .h5, .h6,
 .title, .navbar-brand {
   color: var(--global-text-color);
-  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+  font-family: 'Outfit', 'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif !important;
   /* font-weight: 600; Keeping your bold fix from earlier! */
 }
 
@@ -462,7 +462,7 @@ footer.fixed-bottom {
     color: var(--global-footer-link-color);
 
     &:hover {
-      color: var(--global-theme-color);
+      color: var(--global-hover-color);
       text-decoration: none;
     }
   }
