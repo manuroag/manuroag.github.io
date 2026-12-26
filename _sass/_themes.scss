@@ -82,17 +82,17 @@ html[data-theme="dark"] {
   --global-code-bg-color: #{$green-card-palette-dark2};
   --global-text-color: #{$grey-color-light};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$amarillo-izamal};
+  --global-theme-color: #{$grana-cochinilla};
   --global-hover-color: #E4007C;
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #0d111d;
   --global-footer-text-color: #9ba6c1;
-  --global-footer-link-color: #{$amarillo-cempasuchil};
+  --global-footer-link-color: #E4007C;
   --global-distill-app-color: #{$grey-color-light};
   --global-divider-color: #424246;
   --global-card-bg-color: #{$green-card-palette-dark2};
   --global-navbar-bg-color: #{$grey-color-dark};
-  --global-back-to-top-bg-color: #{$amarillo-cempasuchil};
+  --global-back-to-top-bg-color: #{$grana-cochinilla};
   --global-back-to-top-bg-color2: rgba(
     #{color.channel($white-color, "red", $space: rgb)},
     #{color.channel($white-color, "green", $space: rgb)},
