@@ -9,8 +9,6 @@
       value: Universität des Saarlandes
     - name: email
       value: <a href="mailto:{jose.aguilar@uni-saarland.de}">jose.aguilar@uni-saarland.de</a>
-    - name: Research Interests
-      value: Computational Biophysics, Molecular Dynamics (MD), AI-driven Scientific Discovery, Peptide/Protein Design, Lipid-based Nanocarriers (LNCs), Viral Fusion, G-Protein-Coupled Receptors (GPCRs), Membrane Proteins
     - name: Languages
       value: Spanish (Native), English (C1, IELTS 7.5), French (B1), German (A1)
 
@@ -39,6 +37,11 @@
     - title: Research Intern
       institution: Universität des Saarlandes, Saarbrücken, DE
       year: 2026
+      description:
+        - Investigating the biophysical mechanisms of membrane fusion inhibition by conducting all-atom Molecular Dynamics (MD) simulations of POPC lipid bilayers in GROMACS
+        - Modeling membrane systems across varying concentrations (0% to 20% Mol) of the antiviral compound Cf2642, utilizing the Smaug HPC cluster
+        - Systematically comparing lipid and ligand parameterizations across modern force fields, specifically CHARMM36/CGenFF and LIPID21/OpenFF
+        - Developing customPythonanalysis pipelines to compute membrane density profiles, phosphate thickness, and lipid tail deuterium order parameters
     - title: Graduate Researcher
       institution: Cinvestav, Mexico City, MX
       year: 2023 - 2025
