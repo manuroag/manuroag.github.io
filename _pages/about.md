@@ -9,9 +9,9 @@ profile:
   image: Fermi2.jpg #ProfilePic2.jpg #IMG-20251013-WA0009(1).jpg
   #image: 20241230_163648.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Research Intern</p>
-    <p>Universität des Saarlandes</p>
+  more_info: #>
+#    <p>Research Intern</p>
+#    <p>Universität des Saarlandes</p>
 #    <p>Saarbrücken, Saarland, Germany</p>
 
 news: true # includes a list of news items
