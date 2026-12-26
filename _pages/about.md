@@ -94,7 +94,7 @@ I am currently investigating a mutation in the human H2 receptor (hH2R) (**fig. 
 
 #### AI-driven Drug Discovery
 
-Alongside this, I am developing "[Drug Hunter](https://manuroag.github.io/projects/drug_hunter/)," an independent project focused on predicting drug-protein binding affinity using Graph Convolutional Networks (GCNs) (**fig. 4**) to keep up with the aplications of AI to Science..
+Alongside this, I am developing "[Drug Hunter](https://manuroag.github.io/projects/drug_hunter/)," an independent project focused on predicting drug-protein binding affinity using Graph Convolutional Networks (GCNs) (**fig. 4**) to keep up with the aplications of AI to Science.
 
 <figure class="text-center">
   <img src="/assets/img/GCN.png" 
